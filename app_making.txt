@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --add-data "PF_STATEMENTS;STATEMENT_PF" --icon=skt.ico --name "DD_PF_STATEMENT_UPDATED_V2.0" DD_PF_STATEMENT_V2_15.07.26.py
